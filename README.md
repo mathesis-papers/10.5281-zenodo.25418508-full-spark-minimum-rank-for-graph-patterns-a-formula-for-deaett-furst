@@ -5,13 +5,15 @@
 We answer the request of Deaett, Furst, Hutchens and Mitchell for a closed formula for nfsr(G) in Section 6, p. 21 (arXiv:2611.01102v1) by selecting independent rows through inequalities on disjoint vertex sets. For a graph with an edge, the maximum full-spark nullity is the smaller of the minimum degree and the following integer. For each family of t ≥ 2 disjoint nonempty vertex sets, divide the sum of their external boundary sizes by t-1 and round down, then take the minimum over all families. The formula holds over every infinite field. We obtain sharp bounds from vertex cuts, a sufficient field size for each positive rank and a binary formula in terms of spanning trees.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25418509](https://doi.org/10.5281/zenodo.25418509)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25418508](https://doi.org/10.5281/zenodo.25418508)
 - License: CC-BY-4.0
 - Version: 1
 - Mathesis record: [deaett-furst-hutchens-mitchell-full-spark-minimum-rank](https://mathesis-omega-research.apps.chrono-ai.fun/papers/deaett-furst-hutchens-mitchell-full-spark-minimum-rank?version=1)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Full-spark minimum rank for graph patterns: a formula for Deaett, Furst, Hutchens and Mitchell. Mathesis, version 1. https://mathesis-omega-research.apps.chrono-ai.fun/papers/deaett-furst-hutchens-mitchell-full-spark-minimum-rank?version=1
+Haobo Ma, Wenlin Zhang (2026). Full-spark minimum rank for graph patterns: a formula for Deaett, Furst, Hutchens and Mitchell. Mathesis, version 1. https://doi.org/10.5281/zenodo.25418509
 
 ## Statement progress
 
