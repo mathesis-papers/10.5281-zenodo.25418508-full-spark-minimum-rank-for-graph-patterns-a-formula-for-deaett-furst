@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 79589,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "df5b425c9ee3d73617302efbff5c46205fe7f6177743d4469c685603af485642",
+      "sha256": "df5b425c9ee3d73617302efbff5c46205fe7f6177743d4469c685603af485642"
+    },
+    "source": {
+      "bytes": 9402,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "7ec3bc5691cf106129d5115a867ded764b7c97f1ef1feac39000462ed680c5a4",
+      "sha256": "7ec3bc5691cf106129d5115a867ded764b7c97f1ef1feac39000462ed680c5a4"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "We answer the request of Deaett, Furst, Hutchens and Mitchell for a closed formula for nfsr(G) in Section 6, p. 21 (arXiv:2611.01102v1) by selecting independent rows through inequalities on disjoint vertex sets. For a graph with an edge, the maximum full-spark nullity is the smaller of the minimum degree and the following integer. For each family of t ≥ 2 disjoint nonempty vertex sets, divide the sum of their external boundary sizes by t-1 and round down, then take the minimum over all families. The formula holds over every infinite field. We obtain sharp bounds from vertex cuts, a sufficient field size for each positive rank and a binary formula in terms of spanning trees.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 1,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "cfe955997cc1ca965ff00ad47e23d9a605de9a3a",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/cfe955997cc1ca965ff00ad47e23d9a605de9a3a/D5/S3/Combinatorics/Graph/FullSpark/MinimumRank.lean"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 79589,
+      "sha256": "df5b425c9ee3d73617302efbff5c46205fe7f6177743d4469c685603af485642",
+      "url": "/api/v1/collected-papers/deaett-furst-hutchens-mitchell-full-spark-minimum-rank/files/pdf?version=1"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-19T13:31:07.997931611Z",
+    "record": "deaett-furst-hutchens-mitchell-full-spark-minimum-rank",
+    "repository_name": "10.5281-zenodo.25418508-full-spark-minimum-rank-for-graph-patterns-a-formula-for-deaett-furst",
+    "source": {
+      "bytes": 9402,
+      "sha256": "7ec3bc5691cf106129d5115a867ded764b7c97f1ef1feac39000462ed680c5a4",
+      "url": "/api/v1/collected-papers/deaett-furst-hutchens-mitchell-full-spark-minimum-rank/files/source?version=1"
+    },
+    "title": "Full-spark minimum rank for graph patterns: a formula for Deaett, Furst, Hutchens and Mitchell",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-19T13:31:07.997931611Z",
+        "revision": "1",
+        "version": 1,
+        "version_label": null
+      }
+    ],
+    "work": "deaett-furst-hutchens-mitchell-full-spark-minimum-rank"
+  }
+}

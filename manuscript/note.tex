@@ -1,0 +1,385 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={Full-spark minimum rank for graph patterns: a formula for Deaett, Furst, Hutchens and Mitchell},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Combinatorially symmetric matrices; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\DeclareMathOperator{\nfsr}{nfsr}
+\title{Full-spark minimum rank for graph patterns\\
+\large A formula for Deaett, Furst, Hutchens and Mitchell}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore\\\small ChronoAI Pte Ltd, Singapore}
+\date{19 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We answer the request of Deaett, Furst, Hutchens and Mitchell for a closed
+formula for $\nfsr(G)$ in \cite[\S6, p.~21]{dfhm} (arXiv:2611.01102v1)
+by selecting independent rows through inequalities on disjoint vertex sets.
+For a graph with an edge, the maximum full-spark nullity is the smaller
+of the minimum degree and the following integer. For each family of
+$t\ge2$ disjoint nonempty vertex sets, divide the sum of their external
+boundary sizes by $t-1$ and round down, then take the minimum over all
+families.
+The formula holds over every infinite field. We obtain sharp bounds from vertex cuts, a sufficient
+field size for each positive rank and a binary formula in terms of spanning trees.
+\end{abstract}
+
+\section{The rank formula}
+Let $G=(V,E)$ be a finite simple graph on $n$ vertices. A matrix $A$ over
+a field $K$, with rows and columns indexed by $V$, belongs to
+$\operatorname{CSym}_K(G)$ if, for $i\ne j$,
+\[
+ A_{ij}\ne0\quad\Longleftrightarrow\quad \{i,j\}\in E.
+\]
+The diagonal is free. The entries $A_{ij}$ and $A_{ji}$ may differ.
+A rank-$r$ matrix has \emph{full spark} if every $r$ columns are independent.
+Write $\nfsr_K(G)$ for the least such rank in $\operatorname{CSym}_K(G)$
+when it exists. Over $\mathbb R$ this is $\nfsr(G)$ of \cite[p.~18]{dfhm}.
+
+Two earlier results explain the form of the answer. Becker and Frank's
+source-location formula \cite[Theorem~5]{bf} selects rows whose allowed
+positions pass the matching test of Dau et al.\ \cite[Lemmas~2--4]{dau}.
+The remaining issue is to fit all other rows into their span with every
+required entry nonzero. This gives equality of row spaces where the
+construction in \cite[Theorem~5.7]{dfhm} only requires inclusion.
+
+For connected graphs with an edge, the symmetric analogue equals $n$
+minus the vertex connectivity \cite[Theorem~4.3]{sparks}. In the
+combinatorially symmetric case the authors of \cite[Example~6.11]{dfhm}
+showed that two cliques sharing a vertex can force several rows to compete
+for the same small subspace. We measure that constraint for all disjoint
+sets at once.
+
+Write $N[B]$ for $B$ together with all its neighbors, $N[v]=N[\{v\}]$
+and $b(B)=|N[B]|-|B|$. For $n\ge2$ put
+\[
+ h(G)=\min\left\{\delta(G),\
+ \min_{B_1,\dots,B_t}
+ \left\lfloor\frac{\sum_{i=1}^t b(B_i)}{t-1}\right\rfloor\right\},
+\]
+where $\delta(G)$ is the minimum degree and the inner minimum runs over
+all families of $t\ge2$ pairwise disjoint nonempty subsets of $V$.
+Their neighborhoods may overlap.
+
+\begin{theorem}\label{th:main}
+Over every infinite field $K$, an edgeless graph has $\nfsr_K(G)=0$.
+If $G$ has an edge, then $\nfsr_K(G)=n-h(G)$.
+More precisely, for any $G$ and $1\le r\le n$, rank $r$ is attainable
+with full spark if and only if $k=n-r$ satisfies
+\begin{equation}\label{eq:blocks}
+ k\le\deg(v)\quad(v\in V),\qquad
+ \sum_{i=1}^t b(B_i)\ge k(t-1)
+\end{equation}
+for every family as above.
+\end{theorem}
+
+\section{Choosing the rows}
+
+Fix $1\le r\le n$ and $k=n-r$. Call $I\subseteq V$ admissible if
+\begin{equation}\label{eq:rows}
+ |N[J]|\ge |J|+k\qquad(\varnothing\ne J\subseteq I).
+\end{equation}
+Thus even after deleting any $k$ columns the allowed positions in these
+rows satisfy Hall's condition.
+
+\begin{lemma}\label{lem:selection}
+Assume $k\le\deg(v)$ at every vertex. An admissible set of size $r$
+exists if and only if the block inequalities in \eqref{eq:blocks} hold.
+\end{lemma}
+
+To see the connection with \cite[Proposition~1 and Theorem~5, (4)]{bf},
+replace each edge by both arcs. A $k$-source is a set from which every
+outside vertex can be reached by $k$ paths disjoint except at that vertex.
+Its complement is admissible by Proposition~1. Since every indegree is
+at least $k$, the minimum source size is the maximum of
+$\sum_i(k-b(B_i))$ over disjoint nonempty blocks. The single block $V$
+gives $k$, so the block inequalities say exactly that this minimum is $k$.
+We include a direct proof.
+
+\begin{proof}
+Given such an $I$, let $B$ be nonempty. If $B$ meets $I$, applying
+\eqref{eq:rows} to $B\cap I$ gives $|N[B]|\ge k+|B\cap I|$.
+If $B$ misses $I$, the degree bound gives $|N[B]|\ge k+1$.
+In either case $b(B)\ge k-|B\setminus I|$. Summing over disjoint blocks
+costs at most $|V\setminus I|=k$ in the subtracted terms.
+
+Conversely take an inclusion-maximal admissible $I$. Every singleton
+is admissible, so $I$ is nonempty and \eqref{eq:rows} gives $|I|\le r$.
+Call a nonempty $J\subseteq I$ tight if $|N[J]|=|J|+k$.
+Intersecting tight sets $J,L$ have tight union. Indeed,
+\[
+ |N[J\cup L]|+|N[J\cap L]|
+ \le |N[J]|+|N[L]|=|J\cup L|+|J\cap L|+2k,
+\]
+since $N[J\cap L]\subseteq N[J]\cap N[L]$, and admissibility forces
+equality in both lower bounds. Hence the maximal tight sets are disjoint.
+
+If $I=V$ we are done. Otherwise, for each $v\notin I$ some subset
+$J\cup\{v\}$ of $I\cup\{v\}$ violates \eqref{eq:rows}, with $J\subseteq I$.
+The singleton bound forces $J\ne\varnothing$, so
+\[
+ |J|+k\le |N[J]|\le |N[J\cup\{v\}]|\le |J|+k.
+\]
+Thus $J$ is tight and $N[v]\subseteq N[J]$. Assign $v$ to a maximal
+tight set containing $J$. Write $T_1,\ldots,T_t$ for the maximal tight
+sets and $D_i$ for the vertices assigned to $T_i$. Enlarging $T_i$ to
+$B_i=T_i\cup D_i$ leaves its neighborhood unchanged, so
+$b(B_i)=k-|D_i|$. The $B_i$ are disjoint. Consequently
+\[
+ tk-|V\setminus I|=\sum_i b(B_i)\ge (t-1)k,
+\]
+using $b(B_1)\ge0$ if $t=1$. This gives $|I|\ge n-k$ as required.
+\end{proof}
+
+\section{Realizing the pattern}
+
+For an $r$-dimensional subspace $W\subseteq K^V$ whose projection
+onto every $r$ coordinates is an isomorphism, projection onto any
+$s\le r$ coordinates is surjective by extension to $r$ coordinates.
+In particular, every nonzero vector in $W$ has at least $k+1$ nonzero
+entries.
+
+\begin{proof}[Proof of Theorem~\ref{th:main}]
+Suppose $A$ has positive rank $r$ and full spark. Its row space $W$
+has the projection property above, since each restriction to $r$
+columns has rank $r$. At a nonisolated vertex $v$ the row is nonzero
+and supported in $N[v]$, so $\deg(v)\ge k$. At an isolated vertex
+the column must be nonzero, since it belongs to a set of $r$ independent
+columns. Its diagonal entry is therefore nonzero and the row bound gives
+$k=0$.
+
+Take a basis of rows indexed by $I$. For nonempty $J\subseteq I$ the
+rows in $J$ vanish on $Z=V\setminus N[J]$. Hence $|Z|<r$, and the
+kernel in $W$ of projection onto $Z$ has dimension $r-|Z|$.
+It contains $|J|$ independent rows. Rearranging $|J|\le r-|Z|$ gives
+\eqref{eq:rows}. Lemma~\ref{lem:selection} proves necessity over any field.
+
+For sufficiency choose $I$ by Lemma~\ref{lem:selection}. Form an
+$I\times V$ matrix with a different variable in each position $(i,j)$
+where $j\in N[i]$ and zeros elsewhere. For any $r$ columns $C$,
+\eqref{eq:rows} gives $|N[J]\cap C|\ge |J|$ for every $J\subseteq I$.
+Hall's marriage theorem supplies a matching onto $C$. Its monomial in
+the determinant cannot cancel, since distinct matchings use distinct
+positions. The product of all these determinants and all the variables
+is therefore a nonzero polynomial. Over an infinite field it is nonzero
+at some point, by induction on the number of variables using the
+univariate root bound. The resulting rows have exactly the desired
+supports and span a space $W$ with the projection property.
+
+For every vertex $v$ put $Z_v=V\setminus N[v]$. We have
+$|Z_v|\le r-1$. In
+\[
+ W_v=\{w\in W:w_j=0\text{ for }j\in Z_v\},
+\]
+every coordinate $j\in N[v]$ is a nonzero linear functional by
+surjectivity on $Z_v\cup\{j\}$. Their product in basis coordinates on
+$W_v$ is a nonzero polynomial. A point where it is nonzero supplies a
+row supported exactly on $N[v]$. Using these vectors for the remaining rows preserves the
+row space and hence full spark.
+
+Finally, rank zero is possible exactly for an edgeless graph, via the
+zero matrix, including when $V$ is empty. With an edge, $0\le h(G)<n$
+and \eqref{eq:blocks} is equivalent to $k\le h(G)$. This proves the
+minimum and its attainment.
+\end{proof}
+
+\section{Null supports and vertex cuts}
+
+A \emph{fort} is a nonempty set such that no outside vertex has exactly
+one neighbor in it. Write $\mathcal F_A$ for the supports of all nonzero
+vectors in $\ker A$. Each such support is a fort by the row equations.
+The next result treats the uniform case of \cite[Question~2.5, p.~4]{dfhm}.
+
+\begin{corollary}\label{cor:uniform}
+Let $K$ be infinite and $1\le r\le n$. Some $A\in\operatorname{CSym}_K(G)$
+has $\mathcal F_A=\{S\subseteq V:|S|>r\}$ exactly when
+\eqref{eq:blocks} holds for $k=n-r$.
+\end{corollary}
+\begin{proof}
+For a full-spark matrix of rank $r$, any $r+1$ columns have a dependence
+using them all. For a larger set $S$, these dependences show that every
+coordinate in $S$ is nonzero on some kernel vector supported inside $S$.
+As in the proof of Theorem~\ref{th:main}, the product of the coordinate
+forms is nonzero somewhere on this subspace. Sets of size at most $r$
+are independent. Conversely the prescribed supports imply independence of
+every $r$ columns and dependence of every $r+1$ columns, giving exactly
+rank $r$ and full spark, also when $r=n$.
+\end{proof}
+
+The matroid analogue $\operatorname{tfsr}(G)$ in \cite[pp.~16--18]{dfhm}
+is the minimum rank of a full-spark matroid whose circuits are forts.
+By \cite[Proposition~6.3]{dfhm} these matroids are uniform, with all
+$(r+1)$-sets as circuits at rank $r$.
+
+\begin{corollary}\label{cor:fort}
+If $G$ has an edge and $\delta_+$ denotes its smallest positive degree,
+then $\operatorname{tfsr}(G)=n-\delta_+$. For an edgeless graph it is zero.
+\end{corollary}
+\begin{proof}
+A vertex of degree $d>0$ can witness failure of the fort condition for
+an $(r+1)$-set precisely when $r\le n-1-d$. Choose one neighbor and
+$r$ nonneighbors distinct from the vertex. Isolates cannot witness
+failure, and in an edgeless graph all nonempty sets are forts.
+\end{proof}
+Thus the assertion $\operatorname{tfsr}(G)=n-\delta(G)$ in
+\cite[Theorem~6.7, p.~18]{dfhm} needs a qualification for isolates.
+For $K_2\sqcup K_1$ the value is two instead of three, whereas
+$\nfsr(G)=3$. For a nonempty edgeless graph even the symmetric
+minimum is zero, by the zero matrix. If a disconnected graph has
+an edge, two components have zero boundary. Thus every real full-spark
+matrix of its pattern has rank $n$, and the symmetric minimum is also
+$n$ since adding a scalar diagonal to the adjacency matrix gives an
+invertible matrix outside the roots of a monic polynomial.
+
+\begin{corollary}\label{cor:cut}
+Suppose $G$ has an edge and removing $s$ vertices leaves $m\ge2$
+components. Then
+\[
+ h(G)\le \min\{\delta(G),s+\lfloor s/(m-1)\rfloor\}.
+\]
+Equality holds if the removed vertices form a clique adjacent to all
+others and the components are cliques of orders $a_1,\ldots,a_m$.
+\end{corollary}
+\begin{proof}
+Each component has boundary at most $s$, giving the bound. In the
+clique case $\delta(G)=s+\min_i a_i-1$. Write $s+d$ for the bound.
+Omit $d$ vertices of each component and then any further $s-(m-1)d$
+vertices, a nonnegative number. This leaves $n-s-d$ rows.
+Any nonempty subset meeting the central clique sees all vertices.
+A subset confined to the components sees the entire central clique
+and at least $d$ omitted vertices in a component it meets. Hence
+\eqref{eq:rows} holds with $k=s+d$.
+\end{proof}
+For $s=1$, $m=2$ and both outer sizes at least two, the minimum rank
+is $n-2$. This gives three and five in \cite[Examples~6.10--6.11]{dfhm}.
+For $m\ge s+2$ the same construction has $h(G)=s$ even with arbitrarily
+large minimum degree. The separate question about unrestricted symmetric
+maximum nullity in \cite[p.~21]{dfhm} remains outside this criterion.
+
+\section{Field size}
+
+\begin{corollary}\label{cor:finite}
+For $1\le r\le n$, the positive-rank criterion of
+Theorem~\ref{th:main} also holds over a finite field of order
+$q\ge n+r-1$.
+\end{corollary}
+\begin{proof}
+Only sufficiency remains. For $r=1$ the degree bound forces a complete
+graph and the all-ones matrix works. For $r\ge2$ choose $I$ as before
+and put $S_i=V\setminus N[i]$. Condition \eqref{eq:rows} says
+$|\bigcap_{i\in J}S_i|\le r-|J|$ for nonempty $J\subseteq I$.
+By Lovett's GM--MDS theorem \cite[Theorem~1.2, p.~2]{lovett} there is
+an $r\times n$ matrix with all maximal minors nonzero and row $i$
+zero on $S_i$. Extra zeros are possible.
+
+In its row space $W$, replace the basis rows one at a time. For row $i$
+choose a vector of $W_i$ as defined above, avoiding the coordinate
+kernels for $j\in N[i]$ and the span of the other current basis rows.
+The intersection of that span with $W_i$ is proper since the current
+row lies outside the span. All the coordinate kernels are proper by
+projection. A family of at most $n+1\le q$ proper subspaces cannot cover $W_i$.
+In dimension $d\ge1$ their union has at most
+$1+q(q^{d-1}-1)<q^d$ points since they share zero.
+Thus each replacement preserves the basis and has the exact support.
+Fill the other rows by the same argument without the span restriction.
+\end{proof}
+
+\begin{proposition}\label{prop:binary}
+Over $\mathbb F_2$ the minimum is zero for edgeless graphs and one
+for complete graphs with an edge. In all other cases it is $n-1$
+if the number of spanning trees is odd, and $n$ otherwise.
+\end{proposition}
+\begin{proof}
+The zero and all-ones matrices give the first cases. In the remaining
+cases rank one is impossible by the degree bound. For rank $r\ge2$,
+choose $r$ basis columns. Any additional column must have every
+coefficient nonzero in this basis, since it can replace any basis column.
+Over $\mathbb F_2$ there is only one such column, and two copies would
+contradict full spark. Hence $r\ge n-1$.
+
+Rank $n-1$ has full spark exactly when the kernel is generated by
+the all-ones vector. This forces the matrix to be the graph Laplacian
+$L$ modulo two, since the off-diagonal entries are fixed and the row
+sums vanish. Deleting any one row and corresponding column preserves
+rank by the zero row and column sums. The resulting determinant counts
+spanning trees modulo two. Indeed, the reduced matrix is $DD^T$ for
+the vertex-edge incidence matrix $D$ with that row deleted.
+By Cauchy--Binet the determinant sums squares of maximal minors.
+A cycle gives dependent columns, and an acyclic choice of $n-1$ edges
+is a tree with determinant one by expanding at successive leaves other
+than the deleted vertex, down to the empty determinant.
+
+Finally the determinant with free diagonal is multilinear with leading
+monomial the product of all diagonal variables. It cannot vanish on the
+binary cube, since summing its values modulo two extracts this coefficient.
+Thus full rank is always possible.
+\end{proof}
+For the four-cycle, two adjacent rows satisfy \eqref{eq:rows} at $k=2$,
+so the infinite-field minimum is two. Its four spanning trees give
+binary minimum four.
+
+\begingroup\raggedright
+\paragraph{Formal coverage.}
+The following Lean declarations belong to \texttt{D5.FullSpark}.\par\noindent
+\href{https://github.com/the-omega-institute/trureturing/blob/cfe955997cc1ca965ff00ad47e23d9a605de9a3a/D5/S3/Combinatorics/Graph/FullSpark/BlockCriterion.lean}{\texttt{block\_inequalities\_iff\_admissible\_rows}}
+proves Lemma~\ref{lem:selection} under the degree bound.
+Over infinite fields
+\href{https://github.com/the-omega-institute/trureturing/blob/cfe955997cc1ca965ff00ad47e23d9a605de9a3a/D5/S3/Combinatorics/Graph/FullSpark/PatternRealization.lean}{\texttt{exists\_full\_spark\_iff}}
+proves the positive-rank criterion and
+\href{https://github.com/the-omega-institute/trureturing/blob/cfe955997cc1ca965ff00ad47e23d9a605de9a3a/D5/S3/Combinatorics/Graph/FullSpark/MinimumRank.lean}{\texttt{minimum\_rank\_eq}}
+proves the attained minimum using the largest admissible $k$.
+For Proposition~\ref{prop:binary},
+\href{https://github.com/the-omega-institute/trureturing/blob/7d0ccc821d54097781500d59e01ea67b3d2667c0/D5/S3/Combinatorics/Graph/FullSpark/BinaryMinimumRank.lean}{\texttt{binary\_minimum\_rank\_eq}}
+uses Laplacian rank, and
+\href{https://github.com/the-omega-institute/trureturing/blob/7d0ccc821d54097781500d59e01ea67b3d2667c0/D5/S3/Combinatorics/Graph/FullSpark/BinaryLaplacianCofactor.lean}{\texttt{binary\_minimum\_rank\_cofactor}}
+uses a principal cofactor for a chosen vertex.
+The tree interpretation, Corollaries~\ref{cor:uniform}--\ref{cor:finite}
+and the examples have written proofs. The accompanying program checks
+row selection and binary minima on all labeled graphs of orders one through five.
+\par\endgroup
+
+\begin{thebibliography}{9}
+\bibitem{bf}
+J. Becker and A. Frank, \emph{A quick proof for the matroidal structure
+of a source location problem}, \href{https://egres.elte.hu/qp/egresqp-08-01.pdf}{EGRES Quick-Proof 2008-01} (2008).
+\bibitem{dau}
+S. H. Dau, W. Song, Z. Dong and C. Yuen, \emph{Balanced sparsest generator
+matrices for MDS codes} (2013).
+\href{https://arxiv.org/pdf/1301.5108v1}{arXiv:1301.5108v1}.
+\bibitem{dfhm}
+L. Deaett, V. Furst, J. Hutchens and L. Mitchell,
+\emph{A matroid characterization of the combinatorially symmetric
+maximum nullity of a graph} (2026).
+\href{https://arxiv.org/pdf/2611.01102v1}{arXiv:2611.01102v1}.
+\bibitem{sparks}
+L. Deaett, S. Fallat, V. Furst, J. Hutchens, L. Mitchell and Y. Zhang,
+\emph{Sparks of symmetric matrices and their graphs},
+Electron. J. Linear Algebra \textbf{39} (2023), 591--606.
+\href{https://doi.org/10.13001/ela.2023.8025}{doi:10.13001/ela.2023.8025}.
+\bibitem{lovett}
+S. Lovett, \emph{MDS matrices over small fields: A proof of the GM-MDS
+conjecture} (2018).
+\href{https://arxiv.org/pdf/1803.02523v2}{arXiv:1803.02523v2}.
+\end{thebibliography}
+
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+\end{document}
+

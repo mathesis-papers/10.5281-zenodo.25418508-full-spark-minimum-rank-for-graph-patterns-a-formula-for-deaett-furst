@@ -1,0 +1,277 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:deaett-furst-hutchens-mitchell-full-spark-minimum-rank:1:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "cfe955997cc1ca965ff00ad47e23d9a605de9a3a",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/cfe955997cc1ca965ff00ad47e23d9a605de9a3a/D5/S3/Combinatorics/Graph/FullSpark/MinimumRank.lean"
+      },
+      "lineage": "collected:deaett-furst-hutchens-mitchell-full-spark-minimum-rank:s1",
+      "macros": {
+        "\\nfsr": "\\operatorname{nfsr}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "deaett-furst-hutchens-mitchell-full-spark-minimum-rank",
+      "scope": "in_scope",
+      "statement": "Over every infinite field $K$, an edgeless graph has $\\nfsr_K(G)=0$.\nIf $G$ has an edge, then $\\nfsr_K(G)=n-h(G)$.\nMore precisely, for any $G$ and $1\\le r\\le n$, rank $r$ is attainable\nwith full spark if and only if $k=n-r$ satisfies\n\\begin{equation}\n k\\le\\deg(v)\\quad(v\\in V),\\qquad\n \\sum_{i=1}^t b(B_i)\\ge k(t-1)\n\\end{equation}\nfor every family as above.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Full-spark minimum rank for graph patterns: a formula for Deaett, Furst, Hutchens and Mitchell",
+      "toolchain": null,
+      "version": 1,
+      "work": "deaett-furst-hutchens-mitchell-full-spark-minimum-rank"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:deaett-furst-hutchens-mitchell-full-spark-minimum-rank:1:s2",
+      "kind": "paper",
+      "label": "Lemma",
+      "lean_source": {
+        "revision": "cfe955997cc1ca965ff00ad47e23d9a605de9a3a",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/cfe955997cc1ca965ff00ad47e23d9a605de9a3a/D5/S3/Combinatorics/Graph/FullSpark/MinimumRank.lean"
+      },
+      "lineage": "collected:deaett-furst-hutchens-mitchell-full-spark-minimum-rank:s2",
+      "macros": {
+        "\\nfsr": "\\operatorname{nfsr}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "deaett-furst-hutchens-mitchell-full-spark-minimum-rank",
+      "scope": "in_scope",
+      "statement": "Assume $k\\le\\deg(v)$ at every vertex. An admissible set of size $r$\nexists if and only if the block inequalities in \\eqref{eq:blocks} hold.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Full-spark minimum rank for graph patterns: a formula for Deaett, Furst, Hutchens and Mitchell",
+      "toolchain": null,
+      "version": 1,
+      "work": "deaett-furst-hutchens-mitchell-full-spark-minimum-rank"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:deaett-furst-hutchens-mitchell-full-spark-minimum-rank:1:s3",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "cfe955997cc1ca965ff00ad47e23d9a605de9a3a",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/cfe955997cc1ca965ff00ad47e23d9a605de9a3a/D5/S3/Combinatorics/Graph/FullSpark/MinimumRank.lean"
+      },
+      "lineage": "collected:deaett-furst-hutchens-mitchell-full-spark-minimum-rank:s3",
+      "macros": {
+        "\\nfsr": "\\operatorname{nfsr}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "deaett-furst-hutchens-mitchell-full-spark-minimum-rank",
+      "scope": "in_scope",
+      "statement": "Let $K$ be infinite and $1\\le r\\le n$. Some $A\\in\\operatorname{CSym}_K(G)$\nhas $\\mathcal F_A=\\{S\\subseteq V:|S|>r\\}$ exactly when\n\\eqref{eq:blocks} holds for $k=n-r$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Full-spark minimum rank for graph patterns: a formula for Deaett, Furst, Hutchens and Mitchell",
+      "toolchain": null,
+      "version": 1,
+      "work": "deaett-furst-hutchens-mitchell-full-spark-minimum-rank"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s4",
+      "contributor": null,
+      "identity": "collected:deaett-furst-hutchens-mitchell-full-spark-minimum-rank:1:s4",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "cfe955997cc1ca965ff00ad47e23d9a605de9a3a",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/cfe955997cc1ca965ff00ad47e23d9a605de9a3a/D5/S3/Combinatorics/Graph/FullSpark/MinimumRank.lean"
+      },
+      "lineage": "collected:deaett-furst-hutchens-mitchell-full-spark-minimum-rank:s4",
+      "macros": {
+        "\\nfsr": "\\operatorname{nfsr}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "deaett-furst-hutchens-mitchell-full-spark-minimum-rank",
+      "scope": "in_scope",
+      "statement": "If $G$ has an edge and $\\delta_+$ denotes its smallest positive degree,\nthen $\\operatorname{tfsr}(G)=n-\\delta_+$. For an edgeless graph it is zero.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Full-spark minimum rank for graph patterns: a formula for Deaett, Furst, Hutchens and Mitchell",
+      "toolchain": null,
+      "version": 1,
+      "work": "deaett-furst-hutchens-mitchell-full-spark-minimum-rank"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s5",
+      "contributor": null,
+      "identity": "collected:deaett-furst-hutchens-mitchell-full-spark-minimum-rank:1:s5",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "cfe955997cc1ca965ff00ad47e23d9a605de9a3a",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/cfe955997cc1ca965ff00ad47e23d9a605de9a3a/D5/S3/Combinatorics/Graph/FullSpark/MinimumRank.lean"
+      },
+      "lineage": "collected:deaett-furst-hutchens-mitchell-full-spark-minimum-rank:s5",
+      "macros": {
+        "\\nfsr": "\\operatorname{nfsr}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "deaett-furst-hutchens-mitchell-full-spark-minimum-rank",
+      "scope": "in_scope",
+      "statement": "Suppose $G$ has an edge and removing $s$ vertices leaves $m\\ge2$\ncomponents. Then\n\\[\n h(G)\\le \\min\\{\\delta(G),s+\\lfloor s/(m-1)\\rfloor\\}.\n\\]\nEquality holds if the removed vertices form a clique adjacent to all\nothers and the components are cliques of orders $a_1,\\ldots,a_m$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Full-spark minimum rank for graph patterns: a formula for Deaett, Furst, Hutchens and Mitchell",
+      "toolchain": null,
+      "version": 1,
+      "work": "deaett-furst-hutchens-mitchell-full-spark-minimum-rank"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s6",
+      "contributor": null,
+      "identity": "collected:deaett-furst-hutchens-mitchell-full-spark-minimum-rank:1:s6",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "cfe955997cc1ca965ff00ad47e23d9a605de9a3a",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/cfe955997cc1ca965ff00ad47e23d9a605de9a3a/D5/S3/Combinatorics/Graph/FullSpark/MinimumRank.lean"
+      },
+      "lineage": "collected:deaett-furst-hutchens-mitchell-full-spark-minimum-rank:s6",
+      "macros": {
+        "\\nfsr": "\\operatorname{nfsr}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "deaett-furst-hutchens-mitchell-full-spark-minimum-rank",
+      "scope": "in_scope",
+      "statement": "For $1\\le r\\le n$, the positive-rank criterion of\nTheorem~\\ref{th:main} also holds over a finite field of order\n$q\\ge n+r-1$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Full-spark minimum rank for graph patterns: a formula for Deaett, Furst, Hutchens and Mitchell",
+      "toolchain": null,
+      "version": 1,
+      "work": "deaett-furst-hutchens-mitchell-full-spark-minimum-rank"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s7",
+      "contributor": null,
+      "identity": "collected:deaett-furst-hutchens-mitchell-full-spark-minimum-rank:1:s7",
+      "kind": "paper",
+      "label": "Proposition",
+      "lean_source": {
+        "revision": "cfe955997cc1ca965ff00ad47e23d9a605de9a3a",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/cfe955997cc1ca965ff00ad47e23d9a605de9a3a/D5/S3/Combinatorics/Graph/FullSpark/MinimumRank.lean"
+      },
+      "lineage": "collected:deaett-furst-hutchens-mitchell-full-spark-minimum-rank:s7",
+      "macros": {
+        "\\nfsr": "\\operatorname{nfsr}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "deaett-furst-hutchens-mitchell-full-spark-minimum-rank",
+      "scope": "in_scope",
+      "statement": "Over $\\mathbb F_2$ the minimum is zero for edgeless graphs and one\nfor complete graphs with an edge. In all other cases it is $n-1$\nif the number of spanning trees is odd, and $n$ otherwise.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Full-spark minimum rank for graph patterns: a formula for Deaett, Furst, Hutchens and Mitchell",
+      "toolchain": null,
+      "version": 1,
+      "work": "deaett-furst-hutchens-mitchell-full-spark-minimum-rank"
+    }
+  ]
+}
